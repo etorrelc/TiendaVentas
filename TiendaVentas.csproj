@@ -1,0 +1,60 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWPF>true</UseWPF>
+    <RootNamespace>TiendaVentas</RootNamespace>
+    <AssemblyName>TiendaVentas</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="images\construccion\arena.jpg" />
+    <None Remove="images\construccion\cemento.jpg" />
+    <None Remove="images\construccion\ladrillo.jpg" />
+    <None Remove="images\electricidad\cable.jpg" />
+    <None Remove="images\electricidad\interruptor.jpg" />
+    <None Remove="images\electricidad\tomacorriente.jpg" />
+    <None Remove="images\herramientas\martillo.jpg" />
+    <None Remove="images\herramientas\sierra.jpg" />
+    <None Remove="images\herramientas\taladro.jpg" />
+    <None Remove="images\iluminacion\foco.jpg" />
+    <None Remove="images\iluminacion\proyector.jpg" />
+    <None Remove="images\pinturas\brocha.jpg" />
+    <None Remove="images\pinturas\pintura.jpg" />
+    <None Remove="images\pinturas\rodillo.jpg" />
+    <None Remove="images\plomeria\grifo.jpg" />
+    <None Remove="images\plomeria\tubo.jpg" />
+    <None Remove="images\plomeria\uniones.jpg" />
+    <None Remove="images\seguridad\camara.jpg" />
+    <None Remove="images\seguridad\sensor.jpg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="System.Data.SqlClient" Version="4.8.6" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="images\construccion\arena.jpg" />
+    <Resource Include="images\construccion\cemento.jpg" />
+    <Resource Include="images\construccion\ladrillo.jpg" />
+    <Resource Include="images\electricidad\cable.jpg" />
+    <Resource Include="images\electricidad\interruptor.jpg" />
+    <Resource Include="images\electricidad\tomacorriente.jpg" />
+    <Resource Include="images\herramientas\martillo.jpg" />
+    <Resource Include="images\herramientas\sierra.jpg" />
+    <Resource Include="images\herramientas\taladro.jpg" />
+    <Resource Include="images\iluminacion\foco.jpg" />
+    <Resource Include="images\iluminacion\proyector.jpg" />
+    <Resource Include="images\pinturas\brocha.jpg" />
+    <Resource Include="images\pinturas\pintura.jpg" />
+    <Resource Include="images\pinturas\rodillo.jpg" />
+    <Resource Include="images\plomeria\grifo.jpg" />
+    <Resource Include="images\plomeria\tubo.jpg" />
+    <Resource Include="images\plomeria\uniones.jpg" />
+    <Resource Include="images\seguridad\camara.jpg" />
+    <Resource Include="images\seguridad\sensor.jpg" />
+  </ItemGroup>
+
+</Project>

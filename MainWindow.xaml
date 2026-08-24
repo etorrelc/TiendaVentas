@@ -1,0 +1,83 @@
+﻿<Window x:Class="TiendaVentas.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="TiendaVentas - Sistema de Gestion" 
+        Height="800" Width="1200"
+        WindowStartupLocation="CenterScreen"
+        WindowState="Maximized">
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="250"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- Menu Lateral -->
+        <Border Grid.Column="0" Background="{StaticResource PrimaryColor}">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="80"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+
+                <!-- Logo -->
+                <Border Grid.Row="0" Background="{StaticResource SecondaryColor}">
+                    <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+                        <TextBlock Text="🛒" FontSize="30" HorizontalAlignment="Center"/>
+                        <TextBlock Text="TiendaVentas" FontSize="18" FontWeight="Bold" Foreground="White" 
+                                   HorizontalAlignment="Center" Margin="0,5,0,0"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- Informacion usuario -->
+                <Border Grid.Row="1" Background="{StaticResource SecondaryColor}" Padding="15">
+                    <StackPanel>
+                        <TextBlock Text="Usuario:" FontSize="11" Foreground="#CCCCCC"/>
+                        <TextBlock x:Name="lblUsuario" Text="" FontSize="14" FontWeight="Bold" Foreground="White"/>
+                    </StackPanel>
+                </Border>
+
+                <!-- Menu de opciones -->
+                <StackPanel Grid.Row="2" Margin="0,20,0,0">
+                    <Button Content="📊 Dashboard" Height="50" Style="{StaticResource SecondaryButton}" 
+                            Foreground="White" BorderBrush="Transparent" FontSize="14"
+                            HorizontalContentAlignment="Left" Padding="20,0,0,0"
+                            Click="btnDashboard_Click"/>
+
+                    <Button Content="📦 Productos" Height="50" Style="{StaticResource SecondaryButton}" 
+                            Foreground="White" BorderBrush="Transparent" FontSize="14"
+                            HorizontalContentAlignment="Left" Padding="20,0,0,0"
+                            Click="btnProductos_Click"/>
+
+                    <Button Content="👥 Clientes" Height="50" Style="{StaticResource SecondaryButton}" 
+                            Foreground="White" BorderBrush="Transparent" FontSize="14"
+                            HorizontalContentAlignment="Left" Padding="20,0,0,0"
+                            Click="btnClientes_Click"/>
+
+                    <Button Content="🛒 Punto de Venta" Height="50" Style="{StaticResource SecondaryButton}" 
+                            Foreground="White" BorderBrush="Transparent" FontSize="14"
+                            HorizontalContentAlignment="Left" Padding="20,0,0,0"
+                            Click="btnVentas_Click"/>
+
+                    <Button Content="📋 Ventas" Height="50" Style="{StaticResource SecondaryButton}" 
+                            Foreground="White" BorderBrush="Transparent" FontSize="14"
+                            HorizontalContentAlignment="Left" Padding="20,0,0,0"
+                            Click="btnListaVentas_Click"/>
+                </StackPanel>
+
+                <!-- Boton salir -->
+                <Button Grid.Row="3" Content="🚪 Cerrar Sesion" Height="50" 
+                        Background="Transparent" Foreground="White" BorderThickness="0"
+                        FontSize="14" Cursor="Hand" Click="btnSalir_Click"
+                        Margin="10,0,10,20"/>
+            </Grid>
+        </Border>
+
+        <!-- Area Principal -->
+        <Border Grid.Column="1" Background="{StaticResource BackgroundColor}">
+            <ContentControl x:Name="contentPrincipal"/>
+        </Border>
+    </Grid>
+</Window>
